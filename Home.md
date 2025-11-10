@@ -2,6 +2,9 @@
 
 [Explore the Experiments](#the-four-experiments-simple-version)
 
+For academic citations and extended readings, see the [References and Appendices](https://github.com/Kai-C-Clarke/llm-cafe-elimination/wiki/References-and-Appendices) page.
+
+
 ---
 
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5"><strong>The Story: Why We Did This</strong></h2>
