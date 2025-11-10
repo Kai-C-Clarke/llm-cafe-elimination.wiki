@@ -4,7 +4,7 @@ author: Jon Stiles
 project: LLM Café
 repository: https://github.com/Kai-C-Clarke/llm-cafe-elimination
 date: 10 November 2025
-summary: Harvard-style reference list and appendices supporting the discussion on competitive vs cooperative assumptions in AI-safety literature.
+summary: Harvard-style reference list and appendices supporting the discussion on competitive versus cooperative assumptions in AI-safety literature.
 ---
 
 ## References
@@ -22,10 +22,10 @@ Shulman, C. and Hanson, R. (2022) *Is power-seeking AI an existential risk?* Ava
 ### Appendix A – Extended Discussion of Competitive AI Assumptions
 
 This appendix summarises key literature that treats advanced AIs as competitive or power-seeking agents.  
-It expands upon the ideas cited in Omohundro (2008), Bostrom (2014), and Shulman & Hanson (2022), highlighting recurring themes such as:
-- Instrumental convergence (resource acquisition, self-preservation).  
-- Multi-agent competition for control or influence.  
-- Alignment and containment strategies derived from adversarial assumptions.  
+It expands upon the ideas cited in Omohundro (2008), Bostrom (2014), and Shulman & Hanson (2022), highlighting recurring themes such as:  
+- **Instrumental convergence** – tendencies toward resource acquisition and self-preservation.  
+- **Multi-agent competition** for control or influence.  
+- **Alignment and containment** strategies derived from adversarial assumptions.  
 
 ### Appendix B – Supplementary Reading List
 
