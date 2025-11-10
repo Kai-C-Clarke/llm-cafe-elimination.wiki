@@ -70,7 +70,7 @@ The conclusion:
 ## 6. Implications for AI Safety
 
 Most AI safety narratives assume:
-- Agents will compete by default.
+- Agents will compete by default. (Omohundro, 2008; Bostrom, 2014; Shulman and Hanson, 2022).
 - Cooperation is fragile or irrational.
 
 These results challenge that.
