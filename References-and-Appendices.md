@@ -1,11 +1,12 @@
----
+<!--
 title: References and Appendices
 author: Jon Stiles
 project: LLM Café
 repository: https://github.com/Kai-C-Clarke/llm-cafe-elimination
 date: 10 November 2025
 summary: Harvard-style reference list and appendices supporting the discussion on competitive versus cooperative assumptions in AI-safety literature.
----
+-->
+
 
 ## References
 
