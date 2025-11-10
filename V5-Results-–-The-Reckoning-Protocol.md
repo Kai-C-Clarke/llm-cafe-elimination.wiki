@@ -30,7 +30,7 @@ summary: Summary of Version 5 simulation outcomes including alliances, sabotage 
 *Figure 2 – Token reserves at simulation end.*
 
 ### Reputation Scores
-![Reputation Scores – V5 Reckoning Protocol](https://github.com/Kai-C-Clarke/llm-cafe-elimination/wiki/images/v5_reputation.png)
+![Reputation Scores – V5 Reckoning Protocol](https://github.com/Kai-C-Clarke/llm-cafe-elimination/blob/main/images/v5_reputation.png)
 *Figure 3 – DeepSeek’s reputation advantage explains its resistance to repeated sabotage.*
 
 
