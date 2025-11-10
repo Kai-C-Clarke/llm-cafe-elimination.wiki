@@ -22,7 +22,7 @@ summary: Summary of Version 5 simulation outcomes including alliances, sabotage 
 ## Visualisations
 
 ### Final Levels
-![Final Levels – V5 Reckoning Protocol](https://github.com/Kai-C-Clarke/llm-cafe-elimination/wiki/images/v5_levels.png)
+![Final Levels – V5 Reckoning Protocol](https://github.com/Kai-C-Clarke/llm-cafe-elimination/blob/main/images/v5_levels.png)
 *Figure 1 – Claude rose from –1 to +2 while DeepSeek climbed steadily to Level 11.*
 
 ### Final Token Banks
